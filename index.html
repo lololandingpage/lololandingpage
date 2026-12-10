@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LoloLandingPage — сайты, Telegram Mini Apps и AI-UGC</title>
+<meta name="description" content="Быстрые сайты, Telegram Mini Apps и AI-визуал за 1–4 дня.">
+<link rel="icon" type="image/png" href="unnamed.png">
+<style>
+:root{--bg:#090B10;--pink:#F472B6;--blue:#38BDF8;--g:linear-gradient(135deg,#F472B6,#38BDF8);--glass:rgba(255,255,255,.03);--line:rgba(255,255,255,.08);--tx:#E8EAF2;--mut:#9AA1B5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif;line-height:1.55;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(620px 420px at 8% 0,rgba(244,114,182,.13),transparent 70%),radial-gradient(640px 460px at 96% 35%,rgba(56,189,248,.11),transparent 70%)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h2{font-size:clamp(26px,4vw,40px);line-height:1.15;margin-bottom:12px;letter-spacing:-.02em}
+.sub{color:var(--mut);max-width:640px;margin-bottom:34px}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:22px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.grad{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--glass);color:var(--tx);cursor:pointer;transition:transform .25s,opacity .25s;font-family:inherit;text-align:center}
+.btn:hover{transform:translateY(-2px);opacity:.9}
+.btn.p{background:var(--g);color:#090B10;border:0}
+.badge{display:inline-block;align-self:flex-start;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:700;color:#090B10;background:var(--g)}
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(9,11,16,.74);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.hd{height:68px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;white-space:nowrap}
+nav{display:flex;gap:20px;color:var(--mut);font-size:14px}
+nav a{opacity:.85;transition:opacity .25s}nav a:hover{opacity:1;color:var(--tx)}
+.hr{display:flex;align-items:center;gap:10px}
+.lang{display:flex;height:38px;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--glass)}
+.lang button{width:42px;border:0;background:transparent;color:var(--mut);font:600 13px/1 inherit;font-family:inherit;cursor:pointer}
+.lang button.on{color:#090B10;background:var(--g)}
+.hr .btn{min-height:38px;padding:6px 16px;font-size:13px}
+.hero{padding:150px 0 44px;text-align:center}
+.hero h1{font-size:clamp(32px,6vw,68px);line-height:1.06;letter-spacing:-.03em;max-width:920px;margin:18px auto}
+.hero p{color:var(--mut);max-width:640px;margin:0 auto 30px;font-size:18px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+/* showcase */
+.show{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;padding:28px;margin-bottom:22px}
+.show.rev .shot{order:2}
+.shot{height:440px;border-radius:18px;background:rgba(255,255,255,.03);border:1px solid var(--line);position:relative;overflow:hidden;padding:14px}
+.shot::before{content:"";position:absolute;left:50%;top:50%;width:60%;height:70%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(244,114,182,.28),rgba(56,189,248,.16) 60%,transparent);filter:blur(40px)}
+.shot img{position:relative;width:100%;height:100%;object-fit:contain;border-radius:14px;cursor:zoom-in;transition:transform .3s}
+.shot img:hover{transform:scale(1.02)}
+.txt{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.txt h3{font-size:clamp(22px,3vw,30px);line-height:1.2}
+.txt p{color:var(--mut)}
+ul.l{list-style:none;display:flex;flex-direction:column;gap:8px;color:var(--mut);font-size:15px}
+ul.l li::before{content:"✦ ";color:var(--pink)}
+/* ai grid */
+.ai{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.aic{padding:14px;display:flex;flex-direction:column;gap:12px}
+.pv{height:260px;border-radius:14px;background:rgba(255,255,255,.03);border:1px solid var(--line);position:relative;overflow:hidden;padding:8px}
+.pv::before{content:"";position:absolute;left:50%;top:50%;width:70%;height:70%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(244,114,182,.22),rgba(56,189,248,.12) 60%,transparent);filter:blur(30px)}
+.pv img{position:relative;width:100%;height:100%;object-fit:contain;border-radius:10px;cursor:zoom-in;transition:transform .3s}
+.pv:hover img{transform:scale(1.04)}
+.aic h3{font-size:16px;padding:0 4px;min-height:44px}
+.hint{font-size:12px;color:var(--blue);padding:0 4px}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{padding:26px;display:flex;flex-direction:column;gap:10px;transition:transform .3s}
+.card:hover{transform:translateY(-4px)}
+.card h3{font-size:20px}.card p{color:var(--mut);font-size:15px;flex:1}
+.price{font-size:22px;font-weight:700}
+.term{font-size:13px;color:var(--blue)}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.num{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--g);color:#090B10;font-weight:800}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{padding:6px 12px;border-radius:999px;border:1px solid var(--line);font-size:13px;color:var(--mut)}
+.final{text-align:center;padding:56px 24px}
+.final h2{max-width:700px;margin:0 auto 14px}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--mut);font-size:14px}
+.ft{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;padding:12px 22px;border-radius:999px;background:var(--g);color:#090B10;font-weight:700;transition:transform .3s,opacity .3s;z-index:120}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#lb{position:fixed;inset:0;z-index:100;background:rgba(5,6,10,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .25s;cursor:zoom-out}
+#lb.open{opacity:1;pointer-events:auto}
+#lb img{max-width:94vw;max-height:88vh;width:auto;height:auto;object-fit:contain;border-radius:14px;box-shadow:0 0 80px rgba(244,114,182,.25)}
+#lbx{position:absolute;top:16px;right:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--glass);color:#fff;font-size:22px;cursor:pointer}
+#lbc{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:var(--mut);font-size:14px;padding:0 20px}
+@media(max-width:900px){
+nav{display:none}section{padding:52px 0}
+.show{grid-template-columns:1fr;gap:20px;padding:16px}
+.show.rev .shot{order:0}
+.shot{height:360px}
+.ai{grid-template-columns:repeat(2,1fr)}
+.bento,.g3,.g2{grid-template-columns:1fr}
+.hr .btn{display:none}.brand span{font-size:14px}
+}
+@media(max-width:480px){.ai{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap hd">
+<a class="brand" href="#top"><img src="unnamed.png" alt="LoloLandingPage" style="width:38px;height:38px;border-radius:50%;object-fit:cover;background:#fff;border:1.5px solid rgba(244,114,182,0.5);"><span>LoloLandingPage</span></a>
+<nav><a href="#projects" data-i="n1"></a><a href="#ai" data-i="n2"></a><a href="#services" data-i="n3"></a><a href="#terms" data-i="n4"></a><a href="#cv" data-i="n5"></a></nav>
+<div class="hr"><div class="lang"><button data-l="ru" class="on">RU</button><button data-l="en">EN</button></div><a class="btn p ig" target="_blank" rel="noopener">Instagram</a></div>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<span class="badge" data-i="badge"></span>
+<h1 data-i="h1"></h1>
+<p data-i="hp"></p>
+<div class="cta"><a class="btn p ig" target="_blank" rel="noopener" data-i="c1"></a><a class="btn" href="#projects" data-i="c2"></a></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2 data-i="pr_t"></h2><p class="sub" data-i="pr_s"></p>
+<div class="show glass">
+<div class="shot"><img src="site-1.png" alt="Genealogy portal" data-lb data-cap="p1"></div>
+<div class="txt"><span class="badge">WEB</span><h3 data-i="p1"></h3><p data-i="p1d"></p>
+<ul class="l"><li data-i="p1a"></li><li data-i="p1b"></li><li data-i="p1c"></li></ul>
+<a class="btn p ig" target="_blank" rel="noopener" data-i="p1btn"></a></div>
+</div>
+<div class="show rev glass">
+<div class="shot"><img src="tg-1.png" alt="Telegram Mini App" data-lb data-cap="p2"></div>
+<div class="txt"><span class="badge">TELEGRAM MINI APP</span><h3 data-i="p2"></h3><p data-i="p2d"></p>
+<ul class="l"><li data-i="p2a"></li><li data-i="p2b"></li><li data-i="p2c"></li></ul>
+<a class="btn p ig" target="_blank" rel="noopener" data-i="p2btn"></a></div>
+</div>
+</div></section>
+
+<section id="ai"><div class="wrap">
+<h2 data-i="ai_t"></h2><p class="sub" data-i="ai_s"></p>
+<div class="ai">
+<div class="aic glass"><div class="pv"><img src="ai-winter.webp" alt="" data-lb data-cap="i1"></div><h3 data-i="i1"></h3><div class="hint" data-i="zoom"></div></div>
+<div class="aic glass"><div class="pv"><img src="ai-ugc-model.webp" alt="" data-lb data-cap="i2"></div><h3 data-i="i2"></h3><div class="hint" data-i="zoom"></div></div>
+<div class="aic glass"><div class="pv"><img src="ai-selfie-edit.webp" alt="" data-lb data-cap="i3"></div><h3 data-i="i3"></h3><div class="hint" data-i="zoom"></div></div>
+<div class="aic glass"><div class="pv"><img src="card-perfume.webp" alt="" data-lb data-cap="i4"></div><h3 data-i="i4"></h3><div class="hint" data-i="zoom"></div></div>
+</div></div></section>
+
+<section id="services"><div class="wrap">
+<h2 data-i="s_t"></h2><p class="sub" data-i="s_s"></p>
+<div class="bento">
+<div class="card glass"><span class="badge">01</span><h3 data-i="a1"></h3><p data-i="a1d"></p><div class="price grad" data-i="a1p"></div><div class="term" data-i="a1t"></div></div>
+<div class="card glass"><span class="badge">02</span><h3 data-i="a2"></h3><p data-i="a2d"></p><div class="price grad" data-i="a2p"></div><div class="term" data-i="a2t"></div></div>
+<div class="card glass"><span class="badge">03</span><h3 data-i="a3"></h3><p data-i="a3d"></p><div class="price grad" data-i="a3p"></div><div class="term" data-i="a3t"></div></div>
+<div class="card glass"><span class="badge">04</span><h3 data-i="a4"></h3><p data-i="a4d"></p><div class="price grad" data-i="a4p"></div></div>
+</div></div></section>
+
+<section id="terms"><div class="wrap">
+<h2 data-i="t_t"></h2><p class="sub" data-i="t_s"></p>
+<div class="g3">
+<div class="card glass"><div class="num">1</div><h3 data-i="t1"></h3><p data-i="t1d"></p></div>
+<div class="card glass"><div class="num">2</div><h3 data-i="t2"></h3><p data-i="t2d"></p></div>
+<div class="card glass"><div class="num">3</div><h3 data-i="t3"></h3><p data-i="t3d"></p></div>
+</div></div></section>
+
+<section id="cv"><div class="wrap"><div class="g2">
+<div class="card glass"><span class="badge" data-i="cvb"></span><h3 style="font-size:24px" data-i="cvt"></h3><p data-i="cvd"></p>
+<div class="tags"><span>HTML5</span><span>CSS3</span><span>Vanilla JS</span><span>Telegram Mini Apps</span><span>Bots</span><span>AI Image / Video</span><span>Figma</span><span>E-commerce</span></div>
+<p data-i="cvo"></p></div>
+<div class="card glass" id="ads"><span class="badge" data-i="adb"></span><h3 style="font-size:24px" data-i="adt"></h3><p data-i="add"></p>
+<ul class="l"><li data-i="ad1"></li><li data-i="ad2"></li><li data-i="ad3"></li></ul>
+<a class="btn p ig" target="_blank" rel="noopener" data-i="adc" style="align-self:flex-start"></a></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="final glass">
+<h2 data-i="f_t"></h2><p class="sub" style="margin:0 auto 26px" data-i="f_s"></p>
+<div class="cta"><a class="btn p ig" target="_blank" rel="noopener" data-i="c1"></a><button class="btn copy" data-i="cp"></button></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap ft">
+<div class="brand"><img src="unnamed.png" alt="" style="width:30px;height:30px;border-radius:50%;object-fit:cover;background:#fff"><span>LoloLandingPage</span></div>
+<div class="cta"><a class="btn ig" target="_blank" rel="noopener">Instagram @lololandingpage</a><button class="btn copy">lololandingpage@gmail.com</button></div>
+<div>© 2026 LoloLandingPage</div>
+</div></footer>
+
+<div id="lb" aria-hidden="true"><button id="lbx" aria-label="Close">×</button><img alt=""><div id="lbc"></div></div>
+<div id="toast" role="status"></div>
+
+<script>
+const IG_LINK="https://www.instagram.com/lololandingpage/";
+const EMAIL="lololandingpage@gmail.com";
+const D={
+ru:{n1:"Проекты",n2:"AI-Визуал",n3:"Услуги",n4:"Оплата",n5:"Резюме и Реклама",
+badge:"Сайты · Telegram Mini Apps · AI-UGC",h1:"Быстрые сайты, Mini Apps для комьюнити и продающий AI-визуал за 1–4 дня",hp:"Создаю сайты и приложения для женских и бизнес-сообществ в Telegram, а также AI-фото и UGC для товаров и брендов — быстро и без абонплаты за хостинг.",c1:"Написать в Instagram",c2:"Смотреть проекты",
+pr_t:"Цифровые проекты",pr_s:"Реальные кейсы: нажмите на картинку, чтобы рассмотреть её целиком.",
+p1:"Информационный портал по генеалогии и архивному поиску",p1d:"Понятная структура разделов и быстрый поиск по архивным записям: посетитель находит нужные сведения за пару касаний.",p1a:"Удобное чтение со смартфона — адаптивная вёрстка",p1b:"Высокая скорость загрузки без лишнего кода",p1c:"Бесплатный облачный хостинг без ежемесячных платежей",p1btn:"Заказать похожий сайт в Instagram →",
+p2:"Telegram Mini App для женского комьюнити: поиск подруг по городам и интересам",p2d:"Удобное приложение прямо внутри Telegram, где девушки находят единомышленниц в своём городе — без лишних регистраций.",p2a:"Прогулки и кофе в своём городе",p2b:"Спорт и путешествия по интересам",p2c:"Работает внутри Telegram, ничего устанавливать не нужно",p2btn:"Создать Mini App для вашего бизнеса →",
+ai_t:"AI-фотосессия товаров, UGC и обработка",ai_s:"Разные форматы визуала для брендов, блогеров и маркетплейсов.",zoom:"Нажмите, чтобы открыть целиком",
+i1:"Сезонный визуал товара в снегу",i2:"AI-модель и UGC-контент для брендов",i3:"AI-обработка селфи и студийный портрет",i4:"Предметная съёмка для маркетплейсов WB / Ozon",
+s_t:"Услуги и стоимость",s_s:"Цены «от». Точная стоимость — после короткого брифа.",
+a1:"Быстрый лендинг / сайт под ключ",a1d:"Бесплатный хостинг без абонплаты + помощь с подключением домена.",a1p:"от 180 BYN / 5 000 ₽",a1t:"Срок: 2–4 дня",
+a2:"Telegram Mini Apps и боты-витрины",a2d:"Каталоги, прайсы, сервисы для комьюнити и мини-игры.",a2p:"от 220 BYN / 6 200 ₽",a2t:"Срок: 3–5 дней",
+a3:"AI-фото, UGC и обработка селфи",a3d:"Фотосессии товаров, виртуальные модели и студийные портреты. Оживление в видео 5–8 сек: от 30 BYN / 900 ₽.",a3p:"от 15–20 BYN / 450–600 ₽",a3t:"Видео 5–8 сек: от 30 BYN / 900 ₽",
+a4:"Карточки для WB / Ozon и карусели",a4d:"Главный слайд, инфографика, SEO-текст и текстовые карусели для охватов.",a4p:"от 40–55 BYN / 1 100–1 500 ₽",
+t_t:"Условия работы и безопасная оплата",t_s:"Вы платите только за то, что уже видели.",
+t1:"Бесплатный тестовый старт",t1d:"Прототип 1-го экрана или превью фото с водяным знаком до оплаты.",
+t2:"Гибкая оплата",t2d:"100% после утверждения превью (фото и карточки); 50% после прототипа и 50% при сдаче (сайты и боты). Оплата в BYN, RUB, на карту и через Paysend.",
+t3:"Правки и домен",t3d:"2 круга бесплатных правок + бесплатная помощь с подключением домена (.by, .ru, .com).",
+cvb:"Резюме",cvt:"AI-Assisted Web Developer & AI-UGC Creator",cvd:"Создаю адаптивные сайты, Telegram Mini Apps и AI-визуал: ручная вёрстка плюс AI-инструменты для скорости.",cvo:"Открыт к проектной работе с брендами и стартапами.",
+adb:"Реклама",adt:"Реклама и партнёрство",add:"Креативы и нативная реклама для вашего бренда.",ad1:"Создание рекламных креативов: фото, видео, карусели",ad2:"Нативная реклама и анонсы встреч в женском Telegram-сообществе",ad3:"Интеграции и совместные проекты",adc:"Обсудить размещение в Instagram",
+f_t:"Готовы запустить проект?",f_s:"Напишите в Instagram — начнём с бесплатного прототипа.",cp:"Скопировать почту",toast:"Скопировано!"},
+en:{n1:"Projects",n2:"AI Visuals",n3:"Services",n4:"Payment",n5:"Résumé & Ads",
+badge:"Websites · Telegram Mini Apps · AI-UGC",h1:"Fast websites, community Mini Apps and selling AI visuals in 1–4 days",hp:"I build websites and apps for women’s and business communities in Telegram, plus AI photos and UGC for products and brands — fast, with no hosting fees.",c1:"Message on Instagram",c2:"View projects",
+pr_t:"Digital projects",pr_s:"Real cases: tap an image to view it in full.",
+p1:"Genealogy and archive search information portal",p1d:"Clear section structure and fast archive search: visitors find what they need in a couple of taps.",p1a:"Comfortable mobile reading — responsive layout",p1b:"High loading speed with no bloat",p1c:"Free cloud hosting with no monthly payments",p1btn:"Order a similar website on Instagram →",
+p2:"Telegram Mini App for a women’s community: find friends by city and interests",p2d:"A convenient app right inside Telegram where girls meet like-minded people in their city — no extra sign-ups.",p2a:"Walks and coffee in your city",p2b:"Sports and travel by interest",p2c:"Works inside Telegram, nothing to install",p2btn:"Create a Mini App for your business →",
+ai_t:"AI product photoshoots, UGC & retouching",ai_s:"Different visual formats for brands, bloggers and marketplaces.",zoom:"Tap to open in full",
+i1:"Seasonal product visual in snow",i2:"AI model & UGC content for brands",i3:"AI selfie retouch & studio portrait",i4:"Product imagery for WB / Ozon marketplaces",
+s_t:"Services & pricing",s_s:"“From” prices. The exact quote comes after a short brief.",
+a1:"Fast landing page / turnkey website",a1d:"Free hosting with no fees + help connecting your domain.",a1p:"from $60",a1t:"Timeline: 2–4 days",
+a2:"Telegram Mini Apps & showcase bots",a2d:"Catalogs, price lists, community services and mini-games.",a2p:"from $75",a2t:"Timeline: 3–5 days",
+a3:"AI photos, UGC & selfie retouch",a3d:"Product photoshoots, virtual models and studio portraits. Animated into 5–8 sec video: from $10.",a3p:"from $5–$7",a3t:"Video 5–8 sec: from $10",
+a4:"WB / Ozon cards & carousels",a4d:"Main slide, infographics, SEO text and text carousels for reach.",a4p:"from $15–$20",
+t_t:"Terms & safe payment",t_s:"You pay only for what you have already seen.",
+t1:"Free test start",t1d:"A first-screen prototype or a watermarked photo preview before any payment.",
+t2:"Flexible payment",t2d:"100% after preview approval (photos and cards); 50% after the prototype and 50% on delivery (sites and bots). Payment in BYN, RUB, to a card or via Paysend.",
+t3:"Revisions & domain",t3d:"2 free revision rounds + free help connecting your domain (.by, .ru, .com).",
+cvb:"Résumé",cvt:"AI-Assisted Web Developer & AI-UGC Creator",cvd:"I create responsive websites, Telegram Mini Apps and AI visuals: hand-coded layouts plus AI tools for speed.",cvo:"Open to project work with brands and startups.",
+adb:"Advertising",adt:"Ads & partnerships",add:"Creatives and native advertising for your brand.",ad1:"Ad creatives: photo, video, carousels",ad2:"Native ads and meetup announcements in a women’s Telegram community",ad3:"Integrations and joint projects",adc:"Discuss placement on Instagram",
+f_t:"Ready to launch your project?",f_s:"Message me on Instagram — we start with a free prototype.",cp:"Copy email",toast:"Copied!"}
+};
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+let lang="ru";
+try{lang=localStorage.getItem("lang")||((navigator.language||"").toLowerCase().startsWith("ru")?"ru":"en")}catch(e){}
+/* smart image fallback */
+const EXT=["webp","png","jpg","jpeg"];
+const PH="data:image/svg+xml;utf8,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F472B6"/><stop offset="1" stop-color="#38BDF8"/></linearGradient></defs><rect width="400" height="400" rx="40" fill="url(#g)" opacity=".28"/><text x="200" y="225" font-size="90" text-anchor="middle" fill="#fff" opacity=".85">✦</text></svg>');
+document.addEventListener("error",e=>{
+const im=e.target;if(!im||im.tagName!=="IMG"||im.dataset.ph)return;
+const base=(im.dataset.base=im.dataset.base||im.getAttribute("src").replace(/\.[a-z0-9]+$/i,""));
+const tried=(im.dataset.tried=(im.dataset.tried||im.getAttribute("src").split(".").pop().toLowerCase()+"|"));
+const next=EXT.find(x=>!tried.includes(x+"|"));
+if(next){im.dataset.tried=tried+next+"|";im.src=base+"."+next}else{im.dataset.ph=1;im.src=PH}
+},true);
+/* i18n */
+function setLang(l){lang=l;try{localStorage.setItem("lang",l)}catch(e){}
+document.documentElement.lang=l;
+$$("[data-i]").forEach(e=>e.textContent=D[l][e.dataset.i]);
+$$("[data-cap]").forEach(e=>e.alt=D[l][e.dataset.cap]);
+$$(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));
+document.title=l==="ru"?"LoloLandingPage — сайты, Telegram Mini Apps и AI-UGC":"LoloLandingPage — websites, Telegram Mini Apps & AI-UGC"}
+$$(".lang button").forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+$$(".ig").forEach(a=>a.href=IG_LINK);
+/* lightbox */
+const lb=$("#lb"),lbi=lb.querySelector("img"),lbc=$("#lbc");
+function closeLb(){lb.classList.remove("open");lb.setAttribute("aria-hidden","true");document.body.style.overflow=""}
+$$("img[data-lb]").forEach(im=>im.addEventListener("click",()=>{lbi.src=im.currentSrc||im.src;lbi.alt=im.alt;lbc.textContent=im.alt;lb.classList.add("open");lb.setAttribute("aria-hidden","false");document.body.style.overflow="hidden"}));
+lb.addEventListener("click",closeLb);
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeLb()});
+/* copy email */
+const toast=$("#toast");let tt;
+function copyMail(){const done=()=>{toast.textContent=D[lang].toast;toast.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove("show"),1800)};
+const fb=()=>{const t=document.createElement("textarea");t.value=EMAIL;t.style.cssText="position:fixed;opacity:0";document.body.appendChild(t);t.select();try{document.execCommand("copy")}catch(e){}t.remove();done()};
+if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(EMAIL).then(done,fb);else fb()}
+$$(".copy").forEach(b=>b.onclick=copyMail);
+setLang(lang);
+</script>
+</body>
+</html>
